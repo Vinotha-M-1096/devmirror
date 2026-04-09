@@ -385,3 +385,76 @@
 .share-btn:hover {
   background: #6d28d9;
 }
+@media (max-width: 768px) {
+
+  .report-nav {
+    padding: 14px 20px;
+  }
+
+  .profile-header {
+    padding: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .profile-badges {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .scores-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .middle-row {
+    grid-template-columns: 1fr;
+  }
+
+  .repos-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard {
+    padding: 20px 16px;
+  }
+
+  .profile-name {
+    font-size: 18px;
+  }
+
+  .score-value {
+    font-size: 22px;
+  }
+
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .how-section {
+    padding: 60px 24px;
+  }
+
+  .nav {
+    padding: 20px 24px;
+  }
+
+  .hero-title {
+    font-size: 40px;
+  }
+
+  .hero-subtitle {
+    font-size: 15px;
+  }
+
+  .search-box {
+    flex-direction: column;
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .search-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

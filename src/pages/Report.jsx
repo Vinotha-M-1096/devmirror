@@ -221,19 +221,48 @@ function Report() {
   }
 
   if (loading) return (
+  <div style={{
+    minHeight: '100vh',
+    background: '#0f0a1e',
+    backgroundImage: 'radial-gradient(ellipse at 50% 40%, #2d1b69 0%, #0f0a1e 70%)',
+    display: 'flex',
+    flexDirection: 'column',
+    alignItems: 'center',
+    justifyContent: 'center',
+    fontFamily: 'Inter, sans-serif',
+    textAlign: 'center',
+    gap: '24px'
+  }}>
     <div style={{
-      minHeight: '100vh',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      background: '#0f0a1e',
-      color: '#a78bfa',
-      fontSize: '18px',
-      fontFamily: 'Inter, sans-serif'
-    }}>
-      Analyzing {username}...
+      width: '48px',
+      height: '48px',
+      border: '3px solid #2d1b69',
+      borderTop: '3px solid #7c3aed',
+      borderRadius: '50%',
+      animation: 'spin 1s linear infinite'
+    }}/>
+    <style>{`
+      @keyframes spin {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+      }
+    `}</style>
+    <div>
+      <p style={{
+        fontSize: '20px',
+        fontWeight: '700',
+        color: '#ffffff',
+        margin: '0 0 8px',
+        letterSpacing: '-0.5px'
+      }}>Analyzing {username}</p>
+      <p style={{
+        fontSize: '14px',
+        color: '#6d5fa0',
+        margin: '0'
+      }}>Fetching GitHub data + generating insights...</p>
     </div>
-  )
+  </div>
+)
 
   if (error) return (
     <div style={{

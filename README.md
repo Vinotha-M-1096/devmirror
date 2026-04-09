@@ -1,16 +1,68 @@
-# React + Vite
+# DevMirror 🪞
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> See your developer self, clearly.
 
-Currently, two official plugins are available:
+An AI-powered GitHub profile analyzer that generates skill snapshots, hiring scores, and personalized learning roadmaps for any developer.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+[devmirror-wheat.vercel.app](https://devmirror-wheat.vercel.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🔍 Analyze any public GitHub profile instantly
+- 📊 Hiring score, consistency score & project quality score
+- 🧠 Developer personality type detection
+- 📈 Tech stack language breakdown
+- 🏆 Top repos — AI picked
+- 🎮 Gamified learning roadmap — personalized per user
+- 📋 AI-generated developer summary
+- 🔗 Share report with one click
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React + Vite
+- **Routing:** React Router DOM
+- **APIs:** GitHub REST API
+- **Styling:** Custom CSS
+- **Deployment:** Vercel
+
+## 🚀 Getting Started
+
+```bash
+# Clone the repo
+git clone https://github.com/Vinotha-M-1096/devmirror.git
+
+# Install dependencies
+cd devmirror
+npm install
+
+# Run locally
+npm run dev
+```
+
+## 📸 Screenshots
+
+### Landing Page
+![Landing Page](./src/assets/landing.png)
+
+### Report Dashboard
+![Report Dashboard](./src/assets/report.png)
+
+## 🎯 How It Works
+
+1. Enter any GitHub username
+2. DevMirror fetches real data via GitHub API
+3. Analyzes repos, languages, activity patterns
+4. Generates personalized scores + learning roadmap
+5. Share your report with anyone!
+
+## 👨‍💻 Author
+
+**Vinotha M**
+- GitHub: [@Vinotha-M-1096](https://github.com/Vinotha-M-1096)
+- Project: [DevMirror](https://devmirror-wheat.vercel.app)
+
+---
+
+⭐ Star this repo if you found it useful!
