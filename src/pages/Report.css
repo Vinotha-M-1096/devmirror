@@ -387,10 +387,23 @@
 }
 @media (max-width: 768px) {
 
+ @media (max-width: 768px) {
   .report-nav {
-    padding: 14px 20px;
+    padding: 14px 16px;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
   }
 
+  .report-nav-logo {
+    font-size: 18px;
+  }
+
+  .report-nav-btn {
+    font-size: 12px;
+    padding: 6px 14px;
+  }
+}
   .profile-header {
     padding: 20px;
     flex-wrap: wrap;
